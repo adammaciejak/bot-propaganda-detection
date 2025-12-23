@@ -1,0 +1,57 @@
+# Cache and outputs
+anomaly_labels_cache.pkl
+bot_predictions.csv
+bot_detector_model/
+final_bot_detector_model/
+
+# PyTorch & ML
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (optional, if keeping local datasets)
+*.csv
+*.pkl
+data/
+
+# Large model files
+*.bin
+*.safetensors
